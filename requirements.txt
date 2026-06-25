@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+streamlit
+scikit-learn
+numpy
+pandas
+pytest
+requests
